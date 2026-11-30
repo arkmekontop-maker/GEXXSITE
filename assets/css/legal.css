@@ -1,0 +1,157 @@
+/* GEXX ONLINE — legal pages. Extends style.css. */
+
+.legal-hero {
+  padding: clamp(56px, 7vw, 88px) 0 38px;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(700px 300px at 30% 0%, rgba(200, 255, 62, 0.06), transparent 70%),
+    transparent;
+}
+
+.legal-hero h1 {
+  margin: 16px 0 12px;
+  font-family: var(--font-display);
+  font-size: clamp(38px, 5.5vw, 62px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.legal-meta {
+  color: var(--dim);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.legal-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 720px);
+  justify-content: space-between;
+  gap: 60px;
+  padding: clamp(48px, 6vw, 72px) 0 clamp(72px, 9vw, 110px);
+}
+
+.legal-toc {
+  position: sticky;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  align-self: start;
+  padding-left: 16px;
+  border-left: 1px solid var(--line);
+}
+
+.legal-toc span {
+  margin-bottom: 6px;
+  color: var(--dim);
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.legal-toc a {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+  transition: color 0.18s ease;
+}
+
+.legal-toc a:hover {
+  color: var(--acid);
+}
+
+.legal-content {
+  max-width: 720px;
+}
+
+.legal-content h2 {
+  margin: 38px 0 12px;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.legal-content h2:first-child {
+  margin-top: 0;
+}
+
+.legal-content p {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.78;
+}
+
+.legal-content p + p {
+  margin-top: 12px;
+}
+
+.legal-content ul {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+.legal-content li {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.legal-content li::marker {
+  color: var(--acid);
+}
+
+.legal-content strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.legal-content a {
+  color: var(--acid);
+  text-decoration: underline;
+  text-decoration-color: rgba(200, 255, 62, 0.35);
+  text-underline-offset: 3px;
+}
+
+.legal-content a:hover {
+  text-decoration-color: var(--acid);
+}
+
+@media (max-width: 860px) {
+  .legal-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .legal-toc {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 24px;
+    padding: 18px 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .legal-toc span {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 520px) {
+  .legal-toc {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-content h2 {
+    font-size: 21px;
+  }
+}
