@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gexx.online/sitemap.xml
